@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Inter, system-ui, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14223f"/><stop offset="1" stop-color="#0d1630"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b8def"/></marker>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<g stroke="#5b8def" stroke-opacity=".08"><path d="M0 50H800M0 100H800M0 150H800M0 200H800M0 250H800M0 300H800M0 350H800M0 400H800M50 0V450M100 0V450M150 0V450M200 0V450M250 0V450M300 0V450M350 0V450M400 0V450M450 0V450M500 0V450M550 0V450M600 0V450M650 0V450M700 0V450M750 0V450"/></g>
+<text x="30" y="38" fill="#e2e8f0" font-size="17" font-weight="700">Object detection pipeline</text>
+<!-- scene -->
+<rect x="30" y="70" width="330" height="230" rx="10" fill="#0a1020" stroke="#2c3e63" stroke-width="1.5"/>
+<g stroke="#5b8def" stroke-opacity=".25"><path d="M30 147H360M30 223H360M140 70V300M250 70V300"/></g>
+<g fill="#1b2a4a" stroke="#a9b6cf" stroke-opacity=".5"><rect x="60" y="200" width="120" height="50" rx="8"/><circle cx="85" cy="256" r="12"/><circle cx="160" cy="256" r="12"/><circle cx="270" cy="150" r="22"/><rect x="250" y="172" width="40" height="86" rx="10"/><rect x="305" y="215" width="26" height="45" rx="6"/></g>
+<g fill="none" stroke-width="2.5"><rect x="50" y="190" width="140" height="80" stroke="#f2b84b"/><rect x="236" y="124" width="68" height="142" stroke="#5b8def"/><rect x="298" y="206" width="40" height="62" stroke="#4fd1a5"/></g>
+<g font-size="12" font-weight="600"><rect x="50" y="172" width="42" height="18" fill="#f2b84b"/><text x="56" y="185" fill="#0a1020">car</text><rect x="236" y="106" width="64" height="18" fill="#5b8def"/><text x="242" y="119" fill="#0a1020">person</text><rect x="298" y="188" width="52" height="18" fill="#4fd1a5"/><text x="304" y="201" fill="#0a1020">bottle</text></g>
+<!-- pipeline -->
+<g fill="#111a2e" stroke="#5b8def" stroke-width="2"><rect x="30" y="345" width="110" height="56" rx="10"/><rect x="170" y="345" width="130" height="56" rx="10"/><rect x="330" y="345" width="130" height="56" rx="10"/><rect x="490" y="345" width="120" height="56" rx="10"/><rect x="640" y="345" width="130" height="56" rx="10"/></g>
+<g fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle"><text x="85" y="377">Image</text><text x="235" y="377">YOLO backbone</text><text x="395" y="377">Detection head</text><text x="550" y="377">NMS</text><text x="705" y="377">Boxes + classes</text></g>
+<g stroke="#5b8def" stroke-width="2" marker-end="url(#a)"><path d="M140 373H166"/><path d="M300 373H326"/><path d="M460 373H486"/><path d="M610 373H636"/></g>
+<!-- side tasks -->
+<g fill="#111a2e" stroke="#2c3e63" stroke-width="1.5"><rect x="420" y="70" width="350" height="68" rx="10"/><rect x="420" y="152" width="350" height="68" rx="10"/><rect x="420" y="234" width="350" height="68" rx="10"/></g>
+<g font-size="14" fill="#e2e8f0" font-weight="600"><text x="440" y="98">Classification</text><text x="440" y="180">Image processing</text><text x="440" y="262">Reinforcement learning</text></g>
+<g font-size="12.5" fill="#a9b6cf"><text x="440" y="119">Iris · Breast Cancer · MNIST</text><text x="440" y="201">OpenCV pipelines</text><text x="440" y="283">Q-learning</text></g>
+</svg>

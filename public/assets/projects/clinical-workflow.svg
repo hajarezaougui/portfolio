@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Inter, system-ui, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14223f"/><stop offset="1" stop-color="#0d1630"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b8def"/></marker>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<g stroke="#5b8def" stroke-opacity=".08"><path d="M0 50H800M0 100H800M0 150H800M0 200H800M0 250H800M0 300H800M0 350H800M0 400H800M50 0V450M100 0V450M150 0V450M200 0V450M250 0V450M300 0V450M350 0V450M400 0V450M450 0V450M500 0V450M550 0V450M600 0V450M650 0V450M700 0V450M750 0V450"/></g>
+<text x="30" y="38" fill="#e2e8f0" font-size="17" font-weight="700">Supervised multi-agent graph</text>
+<g fill="#111a2e" stroke="#2c3e63" stroke-width="1.5"><rect x="30" y="130" width="100" height="56" rx="28"/><rect x="670" y="130" width="100" height="56" rx="28"/></g>
+<g fill="#111a2e" stroke="#5b8def" stroke-width="2"><rect x="170" y="125" width="140" height="66" rx="10"/><rect x="350" y="125" width="150" height="66" rx="10"/><rect x="540" y="125" width="100" height="66" rx="10" opacity="0"/></g>
+<rect x="520" y="125" width="130" height="66" rx="10" fill="#111a2e" stroke="#5b8def" stroke-width="2"/>
+<path d="M400 245L455 280L400 315L345 280Z" fill="#5b8def" fill-opacity=".18" stroke="#5b8def" stroke-width="2"/>
+<g fill="#e2e8f0" font-size="14" font-weight="600" text-anchor="middle">
+<text x="80" y="163">Case input</text>
+<text x="240" y="163">Supervisor</text>
+<text x="425" y="163">DiagnosticAgent</text>
+<text x="585" y="163">ReportAgent</text>
+<text x="720" y="163">PDF report</text>
+<text x="400" y="276">Human</text><text x="400" y="294">validation</text></g>
+<g stroke="#5b8def" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M130 158H166"/><path d="M310 158H346"/><path d="M650 158H666"/>
+<path d="M425 191V220H400V241" />
+<path d="M455 280H585V195"/>
+<path d="M345 280H240V195" stroke-dasharray="6 5"/></g>
+<text x="300" y="274" fill="#a9b6cf" font-size="12" text-anchor="end">revise</text>
+<text x="520" y="274" fill="#a9b6cf" font-size="12">approve</text>
+<rect x="30" y="360" width="740" height="62" rx="12" fill="#111a2e" stroke="#2c3e63" stroke-width="1.5"/>
+<g fill="#a9b6cf" font-size="13" text-anchor="middle"><text x="130" y="396">MCP server</text><text x="300" y="396">FastAPI REST API</text><text x="480" y="396">Streamlit interface</text><text x="660" y="396">Docker container</text></g>
+<g stroke="#2c3e63"><path d="M215 372V410M390 372V410M570 372V410"/></g>
+</svg>
